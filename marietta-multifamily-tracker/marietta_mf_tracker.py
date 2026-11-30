@@ -579,15 +579,17 @@ def load_to_postgres(rows: list[dict], jurisdiction: str = "Marietta") -> None:
     never hardcode the connection string. Creates rezoning_cases if needed;
     extend the DDL to match Carlos's starter schema once you have it."""
     import os
+    from pathlib import Path
     try:
         from dotenv import load_dotenv
-        load_dotenv()
+        load_dotenv(Path(__file__).parent / ".env")
     except ImportError:
         pass
     url = os.environ.get("DATABASE_URL", "").strip()
     if not url:
-        print("! --load-postgres: DATABASE_URL not set (copy .env.example to .env)", file=sys.stderr)
+        print("! --load-postgres: DATABASE_URL not set — create .env next to this script with DATABASE_URL=<Carlos link> (copy .env.example to .env)", file=sys.stderr)
         return
+    print("Postgres: DATABASE_URL found, connecting...")
     import psycopg2
     from psycopg2.extras import execute_values
     ddl = """

@@ -1,0 +1,5 @@
+beautifulsoup4>=4.12
+pypdf>=4.0
+# NOTE: HTTP fetching uses the system `wget` binary (see README) —
+# gwinnettcounty.com truncates python-requests/curl responses on some
+# networks, while wget delivers complete files. No requests needed.

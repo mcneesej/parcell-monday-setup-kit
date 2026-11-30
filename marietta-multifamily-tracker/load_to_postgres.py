@@ -15,7 +15,8 @@ import argparse, csv, os, sys
 from pathlib import Path
 try:
     from dotenv import load_dotenv
-    load_dotenv()
+    from pathlib import Path
+    load_dotenv(Path(__file__).parent / ".env")
 except ImportError:
     pass
 import psycopg2

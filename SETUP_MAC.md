@@ -56,6 +56,20 @@ SELECT screen_result, count(*) FROM rezoning_cases GROUP BY 1;
 - The starter schema Carlos pasted — save it as `schema.sql` in this folder.
 - Docker Desktop installed as backup (only if Carlos wants a local DB).
 
+## 7. 48-month outputs included in this kit (Nov 29)
+The live demo above still runs 24 months. These finished 48-month files are in `marietta-multifamily-tracker/output/` as evidence — do not overwrite them before Monday. Copy the `output` folder to `output-48mo-backup` before your live run, since a 24-month `--full` run will replace `multifamily_parcels.csv` with the 2-case version.
+
+- Marietta (Nov 29, 2022–Nov 29, 2026, 204 meetings): `multifamily_parcels.csv` (3 into-multifamily cases — Z2023-13 2360 Delk Rd, Z2025-05 950 Hudson Rd, Z2026-05 890 Canton Rd — plus 3 review rows), `excluded_cases.csv` (106 screened out), `review_queue.csv` (3 rows, incl. the two MXD cases Z2023-05/Z2023-06).
+- Decatur (Nov 29, 2022–Nov 29, 2026): `Decatur_GA_Rezoning_Pull_2022-11-29_to_2026-11-29.csv` (104 rows) and `Decatur_GA_Multifamily_Screen_2022-11-29_to_2026-11-29.csv` (17 rows; exactly 1 rezoning into a multifamily district — Oakhurst Center, 232 East Lake Dr).
+- Gwinnett (Nov 25, 2022–Nov 25, 2026, unincorporated only, 105 meetings): `Gwinnett_Rezoning_2022-11-25_2026-11-25_48mo.csv` (863 appearance rows) and `Gwinnett_Rezoning_2022-11-25_2026-11-25_48mo_distinct_cases.csv` (278 distinct cases).
+
+The Gwinnett tracker code is in the sibling `gwinnett-rezoning-tracker/` folder (`gwinnett_rez_tracker.py` + README + its own `output/` copies), so both Marietta and Gwinnett are rerunnable. Decatur is a verified pull with the multifamily screen run over it, not yet a tracker.
+
+To reproduce the Marietta 48-month run instead:
+```bash
+.venv/bin/python marietta_mf_tracker.py --since 2022-11-29 --until 2026-11-29 --full
+```
+
 ## Troubleshooting
 - `psycopg2` error → you installed requirements.txt not requirements-postgres.txt.
 - SSL error → keep `?sslmode=require` on the end of the string.
