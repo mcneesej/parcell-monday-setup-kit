@@ -1,0 +1,88 @@
+[
+  {
+    "case_no": "Z2026-05",
+    "legistar_no": "20260241",
+    "applicant_title": "Z2026-05 [REZONING] PDC LAND ACQUISITIONS, LLC. (JOHN MATLCOCK & LILY GRACE HUDSON) are requesting the rezoning of 2.18 acres located in Land Lot 1016, 16th District, Parcel 0060 of the 2nd Section, Cobb County, Geor",
+    "address": "890 Canton Road",
+    "acres": "2.18",
+    "existing_zoning": "HI",
+    "requested_zoning": "RHR",
+    "ward": "5B",
+    "reason": "The applicant is requesting the rezoning of 890 Canton Road from HI to RHR to construct a multifamily complex for seniors consisting of sixty-eight (68) units.",
+    "future_land_use": "IM (Industrial \u2013 Manufacturing)",
+    "staff_analysis_date": "03/18/2026",
+    "application_form_date": "2026-03-11",
+    "pc_hearing": "Tuesday, March 31, 2026 \u2013 6:00 pm",
+    "cc_hearing": "Wednesday, April 15, 2026 \u2013 7:00 pm",
+    "evidence": "Z2026-05 [REZONING] PDC LAND ACQUISITIONS, LLC. (JOHN MATLCOCK & LILY GRACE HUDSON) are requesting the rezoning of 2.18 acres located in Land Lot 1016, 16th District, Parcel 0060 of the 2nd Section, Cobb County, Georgia, and being known as 890 Canton Road from HI (Heavy Industrial) to RHR (Residential High Rise). Ward 5B. OTHER BUSINESS: ADJOURNMENT: Page 1 City of Marietta Printed on 3/17/2026 1:19:05PM Department of Development Services 205 Lawrence Street Marietta, Georgia 30060 1 Z2026-05 Canton Rd 890 03/18/2026 REZONING APPLICATION ANALYSIS ZONING CASE #:",
+    "meetings": [
+      {
+        "body": "Planning Commission",
+        "date": "2026-03-31",
+        "agenda_id": "_03312026-2910",
+        "packet_url": "https://ga-marietta.civicplus.com/AgendaCenter/ViewFile/Agenda/_03312026-2910?packet=true"
+      },
+      {
+        "body": "City Council",
+        "date": "2026-04-15",
+        "agenda_id": "_04152026-2922",
+        "packet_url": "https://ga-marietta.civicplus.com/AgendaCenter/ViewFile/Agenda/_04152026-2922?packet=true"
+      }
+    ],
+    "actions": [
+      {
+        "body": "City Council",
+        "date": "2026-04-15",
+        "outcome": "Approved as Amended",
+        "vote": "7-0-0",
+        "ordinance": "8507",
+        "evidence": "Z2026-05 [REZONING] PDC LAND ACQUISITIONS, LLC. (JOHN MATLOCK & LILY GRACE HUDSON) Z2026-05 [REZONING] PDC LAND ACQUISITIONS, LLC. (JOHN MATLOCK & LILY GRACE HUDSON) are requesting the rezoning of 2.18 acres located in Land Lot 1016, 16th District, Parcel 0060 of the 2nd Section, Cobb County, Georgia, and being known as 890 Canton Road from HI (Heavy Industrial) to RHR (Residential High R"
+      }
+    ],
+    "screen_result": "MULTIFAMILY",
+    "exclude_reason": ""
+  },
+  {
+    "case_no": "Z2026-13",
+    "legistar_no": "20260578",
+    "applicant_title": "Z2026-13 [REZONING] IRONVEST INVESTMENT, LLC. (OMIELA, INC.) are requesting the rezoning of 0.42 acres located in Land Lot 645, 17th District, Parcel 0100 of the 2nd Section, Cobb County, Georgia, and being known as 78",
+    "address": "782 Franklin Gateway",
+    "acres": "0.42",
+    "existing_zoning": "PRD-MF",
+    "requested_zoning": "NRC",
+    "ward": "1A",
+    "reason": null,
+    "future_land_use": null,
+    "staff_analysis_date": null,
+    "application_form_date": null,
+    "pc_hearing": null,
+    "cc_hearing": null,
+    "evidence": "Z2026-13 [REZONING] IRONVEST INVESTMENT, LLC. (OMIELA, INC.) are requesting the rezoning of 0.42 acres located in Land Lot 645, 17th District, Parcel 0100 of the 2nd Section, Cobb County, Georgia, and being known as 782 Franklin Gateway from PRD-MF (Planned Residential Development - Multifamily) to NRC (Neighborhood Retail Commercial). Ward 1A. 20260586 Z2026-14 [REZONING] BRIDGE POINTE CHURCH, INC. Z2026-14 [REZONING] BRIDGE POINTE CHURCH, INC. is requesting the rezoning of 3.69 acres located in Land Lot 1286 16th District, Parcel 0740, 2nd Section of Cobb County, Georgia and Land",
+    "meetings": [
+      {
+        "body": "Planning Commission",
+        "date": "2026-07-01",
+        "agenda_id": "_07012026-2982",
+        "packet_url": "https://ga-marietta.civicplus.com/AgendaCenter/ViewFile/Agenda/_07012026-2982?packet=true"
+      },
+      {
+        "body": "City Council",
+        "date": "2026-07-08",
+        "agenda_id": "_07082026-2991",
+        "packet_url": "https://ga-marietta.civicplus.com/AgendaCenter/ViewFile/Agenda/_07082026-2991?packet=true"
+      }
+    ],
+    "actions": [
+      {
+        "body": "City Council",
+        "date": "2026-07-08",
+        "outcome": "Approved",
+        "vote": "7-0-0",
+        "ordinance": "8530",
+        "evidence": "Z2026-13 [REZONING] IRONVEST INVESTMENT, LLC. (OMIELA, INC.) Z2026-13 [REZONING] IRONVEST INVESTMENT, LLC. (OMIELA, INC.) are requesting the rezoning of 0.42 acres located in Land Lot 645, 17th District, Parcel 0100 of the 2nd Section, Cobb County, Georgia, and being known as 782 Franklin Gateway from PRD-MF (Planned Residential Development - Multifamily) to NRC (Neighborhood Retail Commerc"
+      }
+    ],
+    "screen_result": "REVIEW - SET 2 CANDIDATE (out of MF)",
+    "exclude_reason": "SET 2 CANDIDATE: rezoned OUT of multifamily (PRD-MF -> NRC) \u2014 belongs to the out-of-MF screen, not Set 1"
+  }
+]

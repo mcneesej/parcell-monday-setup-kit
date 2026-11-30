@@ -1,1 +1,10 @@
-postgres://59e861da3b86c6a50cc539c937f185c7ea73d1b743b7819bf319f57dfd8b6b5e:sk_dLPkSQl5_O1H0FC6ga2hK@db.prisma.io:5432/postgres?sslmode=require
+
+
+
+Select from * all_cases.json
+
+Select from all_cases.json where outcome = approved
+Select from all_cases.json where outcome = denied
+
+Select from all_cases.json where ScreenResult = approved
+Select from all_cases.json where ScreenResult = 
