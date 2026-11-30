@@ -355,3 +355,11 @@ COMMIT;
 --   \copy (SELECT * FROM excluded_cases)      TO 'output/excluded_cases.csv'      CSV HEADER
 --   \copy (SELECT * FROM review_queue)        TO 'output/review_queue.csv'        CSV HEADER
 -- =============================================================================
+
+Select from * all_cases.json
+
+Select from all_cases.json where outcome = approved
+Select from all_cases.json where outcome = denied
+
+Select from all_cases.json where ScreenResult = approved
+Select from all_cases.json where ScreenResult = 
